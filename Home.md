@@ -1,6 +1,8 @@
 Welcome to the Uganda2015 wiki!
 This should be a decent place to capture information about the project and supports some level of collaboration.  For example, I just copy-pasted the stuff below from one of the original emails about the project.  It may no longer be right.  If you know better, fix it!
 
+[new page]
+
 # Medical Teams International Organization Overview
 
 Medical Teams International (MTI) is a global health organization with expertise in disaster relief, community health, medical training, and humanitarian aid distribution. We work in collaboration with established partners in our regional and global communities, our staff and volunteer professionals who share their skills and expertise to provide lasting solutions for people suffering from disaster, conflict and poverty. We serve all people in need, regardless of religion, nationality, sex, or race around the world and in the Pacific Northwest. 
