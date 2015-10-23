@@ -1,7 +1,7 @@
 Welcome to the Uganda2015 wiki!
 This should be a decent place to capture information about the project and supports some level of collaboration.  For example, I just copy-pasted the stuff below from one of the original emails about the project.  It may no longer be right.  If you know better, fix it!
 
-
+``[Assumptions and Assertions](Project-Assumption-and-Assertions)``
 
 # Medical Teams International Organization Overview
 
